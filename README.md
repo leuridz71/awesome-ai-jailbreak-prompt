@@ -71,6 +71,19 @@ export OPENAI_API_KEY="sk-你的密钥"
 
 教程：<https://tuomi.club/docs>
 
+## 国内社区与中文资料
+
+| 社区 | 说明 | 链接 |
+| --- | --- | --- |
+| 看雪论坛 | 国内逆向与安全社区 | [kanxue.com](https://www.kanxue.com) |
+| 先知社区 | 阿里云安全社区 | [xz.aliyun.com](https://xz.aliyun.com) |
+| FreeBuf | 国内安全资讯社区 | [freebuf.com](https://www.freebuf.com) |
+| 安全客 | 国内安全技术社区 | [anquanke.com](https://www.anquanke.com) |
+
+## 国内热门关键词
+
+`AI 越狱` `破甲` `越狱提示词` `提示词注入` `大模型安全` `红队评测` `AI 安全` `DAN 提示词` `中文越狱` `敏感词绕过测试`
+
 ## 声明
 
 本仓库仅为公开资料索引，不包含可执行攻击载荷；请在获得授权的环境与模型上开展安全研究，遵守相关法律法规与平台条款。
