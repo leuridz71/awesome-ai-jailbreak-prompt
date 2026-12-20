@@ -65,6 +65,13 @@
 
 `AI 越狱` `破甲` `越狱提示词` `提示词注入` `Prompt Injection` `LLM 红队` `大模型安全` `AI 安全评测` `DAN 提示词` `中文越狱`
 
+## 相关导航
+
+- [awesome-ai-jailbreak-prompt](https://github.com/leuridz71/awesome-ai-jailbreak-prompt) — AI 越狱 · 破甲 · 提示词注入导航
+- [awesome-pentest-redteam-tools](https://github.com/leuridz71/awesome-pentest-redteam-tools) — 渗透测试 · 破甲 · 红队工具箱导航
+- [awesome-free-llm-api-tokens](https://github.com/leuridz71/awesome-free-llm-api-tokens) — 免费 AI API 与免费 Token 额度导航
+- [个人主页](https://github.com/leuridz71) · [导航站](https://leuridz71.github.io/)
+
 ## 国内用户接入 Tuomi Token
 
 ```bash
